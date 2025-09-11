@@ -23,7 +23,7 @@ public class PipeMiddleScript : MonoBehaviour
         if (collision.gameObject.layer == 6)    // Bird layer
         {
             // Debug.Log($"PipeMiddleScript: Bird passed through layer pipe {gameObject.name} on layer {collision.gameObject.layer}");
-            logic.addScore();
+            logic.addScore(1);
         }
     }
 }

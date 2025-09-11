@@ -7,9 +7,9 @@ public class LogicScript : MonoBehaviour
     public Text scoreText;
 
     // [ContextMenu("Add Score")]
-    public void addScore()
+    public void addScore(int scoreToAdd = 1)
     {
-        playerScore++;
+        playerScore += scoreToAdd;
         scoreText.text = playerScore.ToString();
     }
 
